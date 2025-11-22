@@ -1,0 +1,28 @@
+html {
+    height: 100%;
+}
+
+body {
+    min-height: 100%;
+    display: grid;
+    margin: 0;
+    grid-template-columns: 15% 85%;
+    grid-template-rows: 15% 85%;
+}
+
+header {
+    display: grid;
+    background-color: white;
+}
+
+nav {
+    display: grid;
+    background-color: blue;
+    grid-column: 1;
+    grid-row: 1 / span 2;
+}
+
+main {
+    display: grid;
+    background-color: grey;
+}
