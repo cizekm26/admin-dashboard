@@ -4,24 +4,28 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="styles/style.css"/>
-    <title>Admin Dashboard</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+<title>Admin Dashboard</title>
 </head>
 <body>
     <header>
-        <div class="search-bar">
-            <form action="">
-                <input type="submit">
-                <input type="text">
-            </form>
-        </div>
+        <form class="search-form" action="">
+            <button class="icon-button" type="submit">
+                <i class="material-icons">search</i>
+            </button>
+            <input class="search-bar" type="text">
+        </form>
         <div class="notification-bar">
-            <button>bell</button>
-            <button>img</button>
-            <p>Morgan Oakley</p>
+            <button class="icon-button"><i class="material-icons">notifications</i></button>
+            <img src="images/dog.jpg" class="profile-img">
+            <p class="user-name">Morgan Oakley</p>
         </div>
         <div class="profile-info">
-            <p class="profile-img">icon</p>
-            <p>Hi there,</p>
+            <img src="images/dog.jpg" class="profile-img">
+            <p class="welcome-text">Hi there,</p>
             <h2>Morgan Oakley</h2>
         </div>
         <div class="action-buttons">
@@ -31,20 +35,30 @@
         </div>
     </header>
     <aside>
-        <h1>Dashboard</h1>
+        <h1 class="navigation-item"><i class="material-icons">dashboard</i>Dashboard</h1>
         <nav>
         <ul>
-            <li><a href="">Home</a></li>
-            <li><a href="">Profile</a></li>
-            <li><a href="">Messages</a></li>
-            <li><a href="">History</a></li>
-            <li><a href="">Tasks</a></li>
-            <li><a href="">Communities</a></li>
+            <li><a href="" class="navigation-item"><i class="material-icons">home</i>
+
+Home</a></li>
+            <li><a href="" class="navigation-item"><i class="material-icons">account_circle
+            </i>Profile</a></li>
+            <li><a href="" class="navigation-item"><i class="material-icons">chat_bubble
+            </i>Messages</a></li>
+            <li><a href="" class="navigation-item"><i class="material-icons">history
+            </i>History</a></li>
+            <li><a href="" class="navigation-item"><i class="material-icons">content_paste
+            </i>Tasks</a></li>
+            <li><a href="" class="navigation-item"><i class="material-icons">group
+            </i>Communities</a></li>
         </ul>
         <ul>
-            <li><a href="">Settings</a></li>
-            <li><a href="">Support</a></li>
-            <li><a href="">Privacy</a></li>
+            <li><a href="" class="navigation-item"><i class="material-icons">settings
+            </i>Settings</a></li>
+            <li><a href="" class="navigation-item"><i class="material-icons">contact_support
+            </i>Support</a></li>
+            <li><a href="" class="navigation-item"><i class="material-icons">privacy_tip
+            </i>Privacy</a></li>
         </ul>
         </nav>
     </aside>
@@ -53,46 +67,70 @@
             <h3>Your Projects</h3>
             <div class="projects-container">
                 <div class="projects-item">
-                    <h4>Super Cool Project</h4>
-                    <p>text</p>
-                    <button>rate</button>
-                    <button>view</button>
-                    <button>share</button>
+                    <div class="projects-content">
+                        <h4>Super Cool Project</h4>
+                        <p>text</p>
+                    </div>
+                    <div class="projects-buttons">
+                        <button class="icon-button"><i class="material-icons">star</i></button>
+                        <button class="icon-button"><i class="material-icons">visibility</i></button>
+                        <button class="icon-button"><i class="material-icons">share</i></button>
+                    </div>
                 </div>
                 <div class="projects-item">
-                    <h4>Super Cool Project</h4>
-                    <p>text</p>
-                    <button>rate</button>
-                    <button>view</button>
-                    <button>share</button>
+                    <div class="projects-content">
+                        <h4>Super Cool Project</h4>
+                        <p>text</p>
+                    </div>
+                    <div class="projects-buttons">
+                        <button class="icon-button"><i class="material-icons">star</i></button>
+                        <button class="icon-button"><i class="material-icons">visibility</i></button>
+                        <button class="icon-button"><i class="material-icons">share</i></button>
+                    </div>
                 </div>
                 <div class="projects-item">
-                    <h4>Super Cool Project</h4>
-                    <p>text</p>
-                    <button>rate</button>
-                    <button>view</button>
-                    <button>share</button>
+                    <div class="projects-content">
+                        <h4>Super Cool Project</h4>
+                        <p>text</p>
+                    </div>
+                  <div class="projects-buttons">
+                        <button class="icon-button"><i class="material-icons">star</i></button>
+                        <button class="icon-button"><i class="material-icons">visibility</i></button>
+                        <button class="icon-button"><i class="material-icons">share</i></button>
+                    </div>
                 </div>
                 <div class="projects-item">
-                    <h4>Super Cool Project</h4>
-                    <p>text</p>
-                    <button>rate</button>
-                    <button>view</button>
-                    <button>share</button>
+                    <div class="projects-content">
+                        <h4>Super Cool Project</h4>
+                        <p>text</p>
+                    </div>
+                    <div class="projects-buttons">
+                        <button class="icon-button"><i class="material-icons">star</i></button>
+                        <button class="icon-button"><i class="material-icons">visibility</i></button>
+                        <button class="icon-button"><i class="material-icons">share</i></button>
+                    </div>
                 </div>
                 <div class="projects-item">
-                    <h4>Super Cool Project</h4>
-                    <p>text</p>
-                    <button>rate</button>
-                    <button>view</button>
-                    <button>share</button>
+                    <div class="projects-content">
+                        <h4>Super Cool Project</h4>
+                        <p>text</p>
+                    </div>
+                    <div class="projects-buttons">
+                        <button class="icon-button"><i class="material-icons">star</i></button>
+                        <button class="icon-button"><i class="material-icons">visibility</i></button>
+                        <button class="icon-button"><i class="material-icons">share</i></button>
+                    </div>
                 </div>
                 <div class="projects-item">
-                    <h4>Super Cool Project</h4>
-                    <p>text</p>
-                    <button>rate</button>
-                    <button>view</button>
-                    <button>share</button>
+                    <div class="projects-content">
+                        <h4>Super Cool Project</h4>
+                        <p>text</p>
+                    </div>
+                    <div class="projects-buttons">
+                        <button class="icon-button"><i class="material-icons">star</i></button>
+                        <button class="icon-button"><i class="material-icons">visibility</i></button>
+                        <button class="icon-button"><i class="material-icons">share</i></button>
+                    </div>
                 </div>
             </div>
         </section>
@@ -117,18 +155,22 @@
             <h3>Trending</h3>
             <div class="trending-container">
                 <div class="trending-item">
+                    <img src="images/dog.jpg" class="profile-img">
                     <h4>user</h4>
                     <p>desc</p>
                 </div>
                 <div class="trending-item">
+                    <img src="images/dog.jpg" class="profile-img">
                     <h4>user</h4>
                     <p>desc</p>
                 </div>
                 <div class="trending-item">
+                    <img src="images/dog.jpg" class="profile-img">
                     <h4>user</h4>
                     <p>desc</p>
                 </div>
                 <div class="trending-item">
+                    <img src="images/dog.jpg" class="profile-img">
                     <h4>user</h4>
                     <p>desc</p>
                 </div>
